@@ -1,0 +1,31 @@
+[
+  {
+    "id": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Resources/deployments/Microsoft.Template-20260621155224/operations/3C41A55845AE85DB",
+    "operationId": "3C41A55845AE85DB",
+    "properties": {
+      "provisioningOperation": "Create",
+      "provisioningState": "Succeeded",
+      "timestamp": "2026-06-21T14:52:32.9163509Z",
+      "duration": "PT2M31.8498684S",
+      "trackingId": "7c5e162f-8341-4b3e-b794-5d62c85d7b4f",
+      "statusCode": "OK",
+      "targetResource": {
+        "id": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Storage/storageAccounts/storekofsfvwmpuhf6",
+        "resourceType": "Microsoft.Storage/storageAccounts",
+        "resourceName": "storekofsfvwmpuhf6"
+      }
+    }
+  },
+  {
+    "id": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Resources/deployments/Microsoft.Template-20260621155224/operations/08584195533358138868",
+    "operationId": "08584195533358138868",
+    "properties": {
+      "provisioningOperation": "EvaluateDeploymentOutput",
+      "provisioningState": "Succeeded",
+      "timestamp": "2026-06-21T14:52:32.9163509Z",
+      "duration": "PT2M31.9748965S",
+      "trackingId": "294e0796-d48f-4145-b43e-63b559b97048",
+      "statusCode": "OK"
+    }
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "id": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Resources/deployments/Microsoft.Template-20260621155224",
+  "name": "Microsoft.Template-20260621155224",
+  "type": "Microsoft.Resources/deployments",
+  "properties": {
+    "templateLink": {
+      "uri": "https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/quickstarts/microsoft.storage/storage-account-create/azuredeploy.json",
+      "contentVersion": "1.0.0.0"
+    },
+    "templateHash": "13120038605368246703",
+    "parameters": {
+      "storageAccountType": {
+        "type": "String",
+        "value": "Standard_LRS"
+      },
+      "location": {
+        "type": "String",
+        "value": "southafricanorth"
+      },
+      "storageAccountName": {
+        "type": "String",
+        "value": "storekofsfvwmpuhf6"
+      }
+    },
+    "mode": "Incremental",
+    "debugSetting": {
+      "detailLevel": "None"
+    },
+    "provisioningState": "Succeeded",
+    "timestamp": "2026-06-21T14:55:04.9225128Z",
+    "duration": "PT2M35.2668935S",
+    "correlationId": "2aa01426-5bf1-40e1-b103-a2a074d3e67b",
+    "providers": [
+      {
+        "namespace": "Microsoft.Storage",
+        "resourceTypes": [
+          {
+            "resourceType": "storageAccounts",
+            "locations": [
+              "southafricanorth"
+            ]
+          }
+        ]
+      }
+    ],
+    "dependencies": [],
+    "outputs": {
+      "storageAccountName": {
+        "type": "String",
+        "value": "storekofsfvwmpuhf6"
+      },
+      "storageAccountId": {
+        "type": "String",
+        "value": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Storage/storageAccounts/storekofsfvwmpuhf6"
+      }
+    },
+    "outputResources": [
+      {
+        "id": "/subscriptions/91aba502-6989-4dbb-91eb-dd978bbd7c5c/resourceGroups/A_New_Resource_Group/providers/Microsoft.Storage/storageAccounts/storekofsfvwmpuhf6"
+      }
+    ],
+    "validationLevel": "Template"
+  },
+  "tags": {
+    "marketplaceItemId": "Microsoft.Template"
+  }
+}
